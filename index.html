@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BelajarPas - Kuis Gaya Belajar</title>
+    <meta
+      name="description"
+      content="Kuis 8 soal untuk siswa SMA dan mahasiswa: lihat kecenderungan gaya belajarmu (visual, auditori, kinestetik) dan dapatkan 3 tips belajar yang bisa langsung dicoba."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400&family=DM+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+
+    <!-- TODO Meta Pixel: tempel kode dasar Pixel di sini saat diaktifkan.
+    <script>
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+      document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', 'NOMOR_PIXEL_ANDA');
+      fbq('track', 'PageView');
+    </script>
+    -->
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <button type="button" id="btn-home" class="brand-button">BelajarPas</button>
+          <span class="header-tagline">Kuis Gaya Belajar</span>
+        </div>
+      </header>
+
+      <main class="site-main">
+        <!-- LAYAR 0: LANDING PAGE / INTRO -->
+        <section id="screen-intro" class="container screen" aria-labelledby="intro-title">
+          <div class="hero-block">
+            <h1 id="intro-title" class="display-title" tabindex="-1">
+              Kenali cara belajarmu yang paling pas
+            </h1>
+            <p class="lead-text">
+              Jawab delapan pertanyaan singkat tentang kebiasaan belajarmu sehari-hari untuk
+              mengetahui metode yang paling cocok bagimu.
+            </p>
+            <div class="cta-row">
+              <button type="button" class="btn btn-primary btn-full-mobile js-start-quiz">
+                Mulai Kuis
+              </button>
+              <span id="intro-meta" class="meta-text">8 pertanyaan, sekitar 3 menit</span>
+            </div>
+          </div>
+
+          <section class="content-section" aria-labelledby="problem-title">
+            <h2 id="problem-title" class="subheadline-title">
+              Sudah belajar lama, tapi materi tetap susah nempel?
+            </h2>
+            <ul class="editorial-list">
+              <li class="editorial-item">
+                <h3 class="item-title">Membaca ulang catatan tidak selalu mempan</h3>
+                <p class="item-body">
+                  Menatap buku berjam-jam sering kurang efektif kalau kamu sebenarnya lebih cepat
+                  paham lewat diskusi atau langsung mengerjakan soal.
+                </p>
+              </li>
+              <li class="editorial-item">
+                <h3 class="item-title">Cara belajar teman belum tentu cocok untukmu</h3>
+                <p class="item-body">
+                  Catatan penuh warna membantu sebagian orang, tapi bisa jadi justru memecah fokus
+                  orang lain.
+                </p>
+              </li>
+              <li class="editorial-item">
+                <h3 class="item-title">Waktu habis mencoba metode yang keliru</h3>
+                <p class="item-body">
+                  Saat tugas dan ujian menumpuk, bingung memilih cara belajar membuat persiapan
+                  terasa jauh lebih berat.
+                </p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="content-section" aria-labelledby="benefit-title">
+            <h2 id="benefit-title" class="subheadline-title">Yang kamu dapat setelah 8 soal</h2>
+            <ul class="editorial-list">
+              <li class="editorial-item">
+                <h3 class="item-title">Rincian kecenderungan belajarmu</h3>
+                <p class="item-body">
+                  Skor Visual, Auditori, dan Kinestetik berdasarkan kebiasaanmu
+                  sehari-hari, termasuk bila hasilnya campuran.
+                </p>
+              </li>
+              <li class="editorial-item">
+                <h3 class="item-title">Tiga langkah praktis yang langsung bisa dicoba</h3>
+                <p class="item-body">
+                  Bukan teori panjang, melainkan cara konkret mencatat, mengulang hafalan, dan
+                  menghadapi materi sulit.
+                </p>
+              </li>
+              <li class="editorial-item">
+                <h3 class="item-title">Ringkas dan tanpa bikin akun</h3>
+                <p class="item-body">
+                  Cukup 8 situasi nyata di kelas atau saat belajar ujian, selesai dalam sekitar 3
+                  menit.
+                </p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="content-section" aria-labelledby="steps-title">
+            <h2 id="steps-title" class="subheadline-title">Alur singkat</h2>
+            <ol class="numbered-list">
+              <li class="numbered-item">
+                <span class="item-number" aria-hidden="true">01</span>
+                <div class="item-content">
+                  <h3 class="item-title">Jawab</h3>
+                  <p class="item-body">
+                    Pilih situasi yang paling sesuai dengan caramu memahami pelajaran.
+                  </p>
+                </div>
+              </li>
+              <li class="numbered-item">
+                <span class="item-number" aria-hidden="true">02</span>
+                <div class="item-content">
+                  <h3 class="item-title">Isi data</h3>
+                  <p class="item-body">
+                    Masukkan nama dan email untuk menampilkan ringkasan hasil.
+                  </p>
+                </div>
+              </li>
+              <li class="numbered-item">
+                <span class="item-number" aria-hidden="true">03</span>
+                <div class="item-content">
+                  <h3 class="item-title">Lihat hasil</h3>
+                  <p class="item-body">
+                    Dapatkan profil gaya belajar serta tiga langkah praktis untuk dicoba.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </section>
+
+          <div class="bottom-cta">
+            <button type="button" class="btn btn-primary btn-full-mobile js-start-quiz">
+              Mulai Kuis
+            </button>
+          </div>
+        </section>
+
+        <!-- LAYAR 1: KUIS 8 PERTANYAAN -->
+        <section id="screen-quiz" class="container screen" hidden aria-labelledby="quiz-question">
+          <div class="progress-block">
+            <div class="progress-header">
+              <span id="quiz-counter" class="progress-label">Soal 1 dari 8</span>
+              <span id="quiz-percent" class="progress-percent"></span>
+            </div>
+            <div
+              id="quiz-progressbar"
+              class="progress-track"
+              role="progressbar"
+              aria-valuenow="1"
+              aria-valuemin="1"
+              aria-valuemax="8"
+              aria-label="Progres kuis"
+            >
+              <div id="quiz-progress-fill" class="progress-fill"></div>
+            </div>
+          </div>
+
+          <div class="quiz-body">
+            <h1 id="quiz-question" class="headline-title" tabindex="-1"></h1>
+            <fieldset class="options-fieldset">
+              <legend id="quiz-legend" class="sr-only"></legend>
+              <div id="quiz-options" class="options-list"></div>
+            </fieldset>
+            <p id="quiz-error" class="error-text" role="alert" hidden></p>
+          </div>
+
+          <div class="action-bar">
+            <button type="button" id="btn-quiz-back" class="btn btn-tertiary">Kembali</button>
+            <button type="button" id="btn-quiz-next" class="btn btn-primary">Lanjut</button>
+          </div>
+        </section>
+
+        <!-- LAYAR 2: FORM NAMA & EMAIL (SIMULASI) -->
+        <section id="screen-form" class="container screen" hidden aria-labelledby="form-title">
+          <div class="form-header">
+            <span id="form-progress-note" class="eyebrow-primary">8 dari 8 pertanyaan selesai</span>
+            <h1 id="form-title" class="headline-title" tabindex="-1">Satu langkah lagi</h1>
+            <p class="body-muted">
+              Lengkapi nama dan emailmu untuk menampilkan ringkasan gaya belajar.
+            </p>
+          </div>
+
+          <form id="lead-form" class="lead-form" novalidate>
+            <div class="field-group">
+              <label for="input-nama" class="field-label">Nama lengkap</label>
+              <input
+                id="input-nama"
+                type="text"
+                name="nama"
+                autocomplete="name"
+                placeholder="Contoh: Nadira Putri"
+                class="text-input"
+              />
+              <span id="input-nama-error" class="error-text" role="alert" hidden></span>
+            </div>
+
+            <div class="field-group">
+              <label for="input-email" class="field-label">Email</label>
+              <input
+                id="input-email"
+                type="email"
+                name="email"
+                inputmode="email"
+                autocomplete="email"
+                placeholder="nama@email.com"
+                class="text-input"
+              />
+              <span id="input-email-error" class="error-text" role="alert" hidden></span>
+            </div>
+
+            <p class="simulation-note">Data hanya untuk simulasi dan tidak disimpan</p>
+
+            <div class="action-bar">
+              <button type="button" id="btn-form-back" class="btn btn-tertiary">Kembali</button>
+              <button type="submit" class="btn btn-primary">Lihat Hasil</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- LAYAR 3: HASIL GAYA BELAJAR -->
+        <section id="screen-result" class="container screen" hidden aria-labelledby="result-headline">
+          <div class="result-intro">
+            <span id="result-greeting" class="eyebrow-primary">Gaya belajarmu</span>
+            <h1 id="result-headline" class="display-title" tabindex="-1"></h1>
+            <span id="result-tied" class="tied-names" hidden></span>
+            <p id="result-description" class="lead-text"></p>
+          </div>
+
+          <section class="content-section" aria-labelledby="scores-title">
+            <h2 id="scores-title" class="section-eyebrow">Rincian kecenderungan</h2>
+            <div id="result-scores" class="scores-list"></div>
+          </section>
+
+          <section class="content-section" aria-labelledby="tips-title">
+            <h2 id="tips-title" class="subheadline-title">3 tips untukmu</h2>
+            <ol id="result-tips" class="numbered-list"></ol>
+          </section>
+
+          <div class="bottom-cta">
+            <button type="button" id="btn-restart" class="btn btn-secondary btn-full-mobile">
+              Ulangi Kuis
+            </button>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <span class="footer-text">Simulasi edukasi untuk siswa SMA dan mahasiswa.</span>
+          <span class="footer-text">Data yang kamu isi tidak disimpan.</span>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Urutan penting: data.js -> quiz.js -> app.js.
+         Script biasa (bukan module) agar tetap jalan saat index.html dibuka langsung (file://). -->
+    <script src="js/data.js"></script>
+    <script src="js/quiz.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
